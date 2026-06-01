@@ -1,0 +1,14 @@
+.DS_Store
+*.swp
+*.swo
+*.log
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+.env
+.env.local
+.vscode/
+.idea/
+.env.example
